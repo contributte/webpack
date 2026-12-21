@@ -20,7 +20,7 @@
     "issues": "https://github.com/contributte/webpack/issues"
   },
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "ext-curl": "*",
     "nette/di": "^3.2.0"
   },
